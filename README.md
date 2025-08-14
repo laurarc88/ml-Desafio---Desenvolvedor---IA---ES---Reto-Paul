@@ -1,5 +1,7 @@
 Proyecto de Detección de Amenazas con IA
 
+Este proyecto es parte del reto "Desenvolvedor - IA - ES - Reto Paul" y consiste en desarrollar una API con FastAPI para detección de anomalías en registros de acceso utilizando un modelo Isolation Forest.
+
 Descripción de Arquitectura y Flujos de Agentes
 
 La aplicación está compuesta por los siguientes módulos principales:
@@ -27,8 +29,8 @@ Ejecución Local (sin Docker)
 1. Clonar o descargar el proyecto
 
 bash
-git clone <URL_DEL_REPOSITORIO>
-cd reto-ia
+git clone https://github.com/laurarc88/ml-Desafio---Desenvolvedor---IA---ES---Reto-Paul.git
+cd ml-Desafio---Desenvolvedor---IA---ES---Reto-Paul/reto-ia
 
 2. Crear y activar entorno virtual
 
