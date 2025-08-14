@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "timestamp": "2025-07-01 09:12:11",
+      "ip": "192.168.1.55",
+      "user": "alice",
+      "method": "GET",
+      "path": "/products",
+      "status": 200,
+      "user_agent": "Mozilla/5.0"
+    },
+    {
+      "timestamp": "2025-07-01 02:31:55",
+      "ip": "10.0.5.13",
+      "user": "admin",
+      "method": "POST",
+      "path": "/wp-login.php",
+      "status": 401,
+      "user_agent": "sqlmap/1.6"
+    }
+  ]
+}
